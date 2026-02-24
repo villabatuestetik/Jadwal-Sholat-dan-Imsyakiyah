@@ -1,3 +1,5 @@
+// Created by Irfan Prastiyanto - www.Desainew.com
+
 // Fungsi untuk mengubah format "Senin, 03/02/2026" menjadi "3 Feb 2026"
     function formatTanggalIndo(teksTanggal) {
         const bulanIndo = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
@@ -63,3 +65,4 @@
     }
 }
     getJadwalMyQuran();
+
